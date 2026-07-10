@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>品牌免費行銷健檢問卷｜一對一品牌診斷</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:PingFang TC,Microsoft JhengHei,sans-serif;}
+body{background:#f7f9fa;color:#333;line-height:1.7;padding:20px;}
+.container{max-width:800px;margin:0 auto;background:#fff;padding:30px;border-radius:16px;box-shadow:0 4px 12px #00000012;}
+h1{font-size:22px;color:#222;text-align:center;margin-bottom:12px;}
+.desc{color:#666;font-size:15px;text-align:center;margin-bottom:30px;}
+.section-title{font-size:17px;font-weight:bold;margin:35px 0 15px;color:#222;border-left:4px solid #4488ff;padding-left:10px;}
+.q-block{margin-bottom:22px;}
+.q-title{font-weight:500;margin-bottom:8px;font-size:15px;}
+.opt{margin:6px 0;display:block;font-size:14px;}
+input[type="text"]{width:100%;padding:10px 12px;border:1px solid #ddd;border-radius:8px;margin-top:6px;font-size:14px;}
+textarea{width:100%;padding:10px 12px;border:1px solid #ddd;border-radius:8px;margin-top:6px;font-size:14px;min-height:80px;}
+.btn{width:100%;padding:14px;border:none;border-radius:10px;background:#4488ff;color:#fff;font-size:16px;margin-top:20px;cursor:pointer;}
+.btn:hover{background:#3377ee;}
+.note{font-size:13px;color:#999;margin-top:4px;}
+.success-text{display:none;text-align:center;color:#22aa66;font-weight:bold;margin-top:20px;}
+.error-tip{color:#e53935;font-size:13px;margin-top:4px;display:none;}
+.error-input{border-color:#e53935 !important;}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>品牌行銷健檢問卷｜免費一對一品牌診斷</h1>
+<p class="desc">透過簡單問卷，完整了解你的品牌現況、痛點與目標，為你量身規劃適合的行銷方式，所有內容僅供內部診斷使用，不會對外曝光。</p>
+
+<form id="brandForm" method="POST" action="https://formsubmit.co/8ubble.16@gmail.com">
+
+<div class="section-title">品牌基本資訊（了解品牌真實背景）</div>
+
+<div class="q-block" data-required="1">
+<div class="q-title">1. 品牌名稱（可附上品牌IG連結/帳號）</div>
+<input type="text" name="brand_main_name" placeholder="請填寫完整品牌名稱，可附上IG帳號/連結" required>
+<p class="error-tip">此欄位為必填，請填寫品牌名稱或IG資訊</p>
+</div>
+
+<div class="q-block" data-required="2">
+<div class="q-title">2. 主要商品/服務</div>
+<input type="text" name="brand_name" placeholder="例如：甜點工作室、一對一健身課程、美膚保養" required>
+<p class="error-tip">此欄位為必填，請填寫主力營業商品或服務</p>
+</div>
+
+<div class="q-block" data-required="3">
+<div class="q-title">3. 品牌目前營運多久？（單選）</div>
+<label class="opt"><input type="radio" name="brand_time" value="尚未開始營運" required> 尚未開始營運</label>
+<label class="opt"><input type="radio" name="brand_time" value="0–6 個月"> 0–6 個月</label>
+<label class="opt"><input type="radio" name="brand_time" value="6 個月–2 年"> 6 個月–2 年</label>
+<label class="opt"><input type="radio" name="brand_time" value="2 年以上"> 2 年以上</label>
+<label class="opt"><input type="radio" name="brand_time" value="其他"> 其他：<input type="text" name="brand_time_other" placeholder="自行填寫"></label>
+<p class="error-tip">請選擇品牌營運時長</p>
+</div>
+
+<div class="q-block" data-required="4">
+<div class="q-title">4. 目前主要營收來源？（單選）</div>
+<label class="opt"><input type="radio" name="revenue_source" value="商品銷售" required> 商品銷售</label>
+<label class="opt"><input type="radio" name="revenue_source" value="課程／教學服務"> 課程／教學服務</label>
+<label class="opt"><input type="radio" name="revenue_source" value="場地租借"> 場地租借</label>
+<label class="opt"><input type="radio" name="revenue_source" value="專業服務"> 專業服務</label>
+<label class="opt"><input type="radio" name="revenue_source" value="其他"> 其他：<input type="text" name="revenue_other" placeholder="自行填寫"></label>
+<p class="error-tip">請選擇主要營收來源</p>
+</div>
+
+<div class="q-block" data-required="5">
+<div class="q-title">5. 請簡單介紹你的品牌故事與成立原因</div>
+<textarea name="brand_story" placeholder="例如：因為自己熱愛、想解決顧客某個問題、自身專業轉職、看見市場缺口…" required></textarea>
+<p class="note">（這題很重要，品牌真正的價值、核心理念通常藏在這裡）</p>
+<p class="error-tip">此欄位為必填，請填寫品牌故事</p>
+</div>
+
+
+<div class="section-title">品牌定位與市場認知（找出你的品牌差異優勢）</div>
+
+<div class="q-block" data-required="6">
+<div class="q-title">1. 你認為你的品牌最大的特色是什麼？</div>
+<textarea name="brand_feature" placeholder="例如：客製化、手把手教學、用料扎實、風格獨特、價格透明、服務細節度高…" required></textarea>
+<p class="error-tip">此欄位為必填，請填寫品牌特色</p>
+</div>
+
+<div class="q-block" data-required="7">
+<div class="q-title">2. 消費者為什麼會選擇你，而不是其他競爭品牌？（可選2–3個最相關，至少選1個）</div>
+<label class="opt"><input type="checkbox" name="choose_reason" value="專業度更高、技術/服務更扎實"> 專業度更高、技術/服務更扎實</label>
+<label class="opt"><input type="checkbox" name="choose_reason" value="產品/服務品質、成果更穩定"> 產品/服務品質、成果更穩定</label>
+<label class="opt"><input type="checkbox" name="choose_reason" value="價格透明、CP值更高"> 價格透明、CP值更高</label>
+<label class="opt"><input type="checkbox" name="choose_reason" value="服務更細心、親切、有溫度"> 服務更細心、親切、有溫度</label>
+<label class="opt"><input type="checkbox" name="choose_reason" value="有獨特風格、客製化差異性"> 有獨特風格、客製化差異性</label>
+<label class="opt"><input type="checkbox" name="choose_reason" value="售後服務完善、有保障"> 售後服務完善、有保障</label>
+<label class="opt"><input type="checkbox" name="choose_reason" value="實績案例多、可信度高"> 實績案例多、可信度高</label>
+<label class="opt"><input type="checkbox" name="choose_reason" value="在地經營、就近服務更便利"> 在地經營、就近服務更便利</label>
+<label class="opt"><input type="checkbox" name="choose_reason" value="其他"> 其他：<input type="text" name="choose_other" placeholder="自行填寫"></label>
+<p class="error-tip">請至少選擇一項品牌優勢</p>
+</div>
+
+<div class="q-block" data-required="8">
+<div class="q-title">3. 目前最想讓消費者記住你的關鍵印象是？（單選）</div>
+<label class="opt"><input type="radio" name="brand_impression" value="專業可靠" required> 專業可靠</label>
+<label class="opt"><input type="radio" name="brand_impression" value="高品質"> 高品質</label>
+<label class="opt"><input type="radio" name="brand_impression" value="年輕潮流"> 年輕潮流</label>
+<label class="opt"><input type="radio" name="brand_impression" value="親切有溫度"> 親切有溫度</label>
+<label class="opt"><input type="radio" name="brand_impression" value="創新獨特"> 創新獨特</label>
+<label class="opt"><input type="radio" name="brand_impression" value="高 CP 值"> 高 CP 值</label>
+<label class="opt"><input type="radio" name="brand_impression" value="其他"> 其他：<input type="text" name="impression_other" placeholder="自行填寫"></label>
+<p class="error-tip">請選擇品牌關鍵印象</p>
+</div>
+
+<div class="q-block" data-required="9">
+<div class="q-title">4. 目前是否有主要競爭品牌或參考對象？（可附上對方IG）</div>
+<input type="text" name="competitor" placeholder="可填品牌名、同業IG帳號/連結、參考對象" required>
+<p class="note">（幫助我判斷你目前的品牌定位是否清晰、有無市場差異）</p>
+<p class="error-tip">此欄位為必填，請填寫參考同業或競品資訊</p>
+</div>
+
+
+<div class="section-title">品牌目前目標（了解你未來想走到哪裡）</div>
+
+<div class="q-block" data-required="10">
+<div class="q-title">1. 未來 3–6 個月，你最希望改善什麼？（可選2–3個最相關，至少選1個）</div>
+<label class="opt"><input type="checkbox" name="goal_short" value="增加品牌曝光"> 增加品牌曝光</label>
+<label class="opt"><input type="checkbox" name="goal_short" value="增加粉絲與社群互動"> 增加粉絲與社群互動</label>
+<label class="opt"><input type="checkbox" name="goal_short" value="提升影片觀看與觸及"> 提升影片觀看與觸及</label>
+<label class="opt"><input type="checkbox" name="goal_short" value="增加詢問／預約"> 增加詢問／預約</label>
+<label class="opt"><input type="checkbox" name="goal_short" value="提升商品成交"> 提升商品成交</label>
+<label class="opt"><input type="checkbox" name="goal_short" value="提升舊客回購"> 提升舊客回購</label>
+<label class="opt"><input type="checkbox" name="goal_short" value="建立品牌形象"> 建立品牌形象</label>
+<label class="opt"><input type="checkbox" name="goal_short" value="其他"> 其他：<input type="text" name="goal_short_other" placeholder="自行填寫"></label>
+<p class="error-tip">請至少選擇一項短期改善目標</p>
+</div>
+
+<div class="q-block" data-required="11">
+<div class="q-title">2. 如果半年後行銷做成功，你最希望看到什麼改變？（可選2–3個最相關，至少選1個）</div>
+<label class="opt"><input type="checkbox" name="goal_future" value="社群曝光、品牌知名度大幅提升"> 社群曝光、品牌知名度大幅提升</label>
+<label class="opt"><input type="checkbox" name="goal_future" value="粉絲、追蹤數穩定成長，累積品牌族群"> 粉絲、追蹤數穩定成長，累積品牌族群</label>
+<label class="opt"><input type="checkbox" name="goal_future" value="影片觸及、觀看流量明顯變多"> 影片觸及、觀看流量明顯變多</label>
+<label class="opt"><input type="checkbox" name="goal_future" value="日常詢問、預約數穩定增加"> 日常詢問、預約數穩定增加</label>
+<label class="opt"><input type="checkbox" name="goal_future" value="商品/服務成交營收穩定提升"> 商品/服務成交營收穩定提升</label>
+<label class="opt"><input type="checkbox" name="goal_future" value="建立完整品牌形象，和同業做出差異"> 建立完整品牌形象，和同業做出差異</label>
+<label class="opt"><input type="checkbox" name="goal_future" value="舊客願意回購、介紹新客，客源更穩定"> 舊客願意回購、介紹新客，客源更穩定</label>
+<label class="opt"><input type="checkbox" name="goal_future" value="其他"> 其他：<input type="text" name="goal_future_other" placeholder="自行填寫"></label>
+<p class="error-tip">請至少選擇一項長期期望改變</p>
+</div>
+
+
+<div class="section-title">目前社群與內容狀況（精準找出內容問題）</div>
+
+<div class="q-block" data-required="12">
+<div class="q-title">1. 目前經營哪些平台？（可選2–3個主要經營平台，至少選1個）</div>
+<label class="opt"><input type="checkbox" name="platform" value="Instagram"> Instagram</label>
+<label class="opt"><input type="checkbox" name="platform" value="Facebook"> Facebook</label>
+<label class="opt"><input type="checkbox" name="platform" value="TikTok"> TikTok</label>
+<label class="opt"><input type="checkbox" name="platform" value="Google 商家"> Google 商家</label>
+<label class="opt"><input type="checkbox" name="platform" value="官網"> 官網</label>
+<label class="opt"><input type="checkbox" name="platform" value="尚未經營"> 尚未經營</label>
+<label class="opt"><input type="checkbox" name="platform" value="其他"> 其他：<input type="text" name="platform_other" placeholder="自行填寫"></label>
+<p class="error-tip">請至少選擇一個經營平台</p>
+</div>
+
+<div class="q-block" data-required="13">
+<div class="q-title">2. 目前發文頻率？（單選）</div>
+<label class="opt"><input type="radio" name="post_freq" value="很少更新" required> 很少更新</label>
+<label class="opt"><input type="radio" name="post_freq" value="一週一次"> 一週一次</label>
+<label class="opt"><input type="radio" name="post_freq" value="一週 2–3 次"> 一週 2–3 次</label>
+<label class="opt"><input type="radio" name="post_freq" value="固定每日更新"> 固定每日更新</label>
+<label class="opt"><input type="radio" name="post_freq" value="其他"> 其他：<input type="text" name="freq_other" placeholder="自行填寫"></label>
+<p class="error-tip">請選擇發文頻率</p>
+</div>
+
+<div class="q-block" data-required="14">
+<div class="q-title">3. 目前內容經營最大的困難？（可選2–3個最嚴重問題，至少選1個）</div>
+<label class="opt"><input type="checkbox" name="content_problem" value="不知道要拍什麼"> 不知道要拍什麼</label>
+<label class="opt"><input type="checkbox" name="content_problem" value="沒有內容規劃"> 沒有內容規劃</label>
+<label class="opt"><input type="checkbox" name="content_problem" value="有素材但不知道怎麼整理"> 有素材但不知道怎麼整理</label>
+<label class="opt"><input type="checkbox" name="content_problem" value="不會剪輯影片"> 不會剪輯影片</label>
+<label class="opt"><input type="checkbox" name="content_problem" value="內容有做但沒流量"> 內容有做但沒流量</label>
+<label class="opt"><input type="checkbox" name="content_problem" value="有流量但沒有轉換"> 有流量但沒有轉換</label>
+<label class="opt"><input type="checkbox" name="content_problem" value="其他"> 其他：<input type="text" name="content_other" placeholder="自行填寫"></label>
+<p class="error-tip">請至少選擇一項內容經營困難點</p>
+</div>
+
+<div class="q-block" data-required="15">
+<div class="q-title">4. 目前影片主要製作方式？（單選）</div>
+<label class="opt"><input type="radio" name="video_make" value="自己拍攝" required> 自己拍攝</label>
+<label class="opt"><input type="radio" name="video_make" value="員工協助拍攝"> 員工協助拍攝</label>
+<label class="opt"><input type="radio" name="video_make" value="外包拍攝"> 外包拍攝</label>
+<label class="opt"><input type="radio" name="video_make" value="完全沒有影片素材"> 完全沒有影片素材</label>
+<label class="opt"><input type="radio" name="video_make" value="其他"> 其他：<input type="text" name="video_other" placeholder="自行填寫"></label>
+<p class="error-tip">請選擇影片製作方式</p>
+</div>
+
+
+<div class="section-title">流量與廣告狀況（找出曝光、流量問題）</div>
+
+<div class="q-block" data-required="16">
+<div class="q-title">1. 目前有投放廣告嗎？（單選）</div>
+<label class="opt"><input type="radio" name="ad_status" value="沒有投放過" required> 沒有投放過</label>
+<label class="opt"><input type="radio" name="ad_status" value="曾經投放，但效果不明顯"> 曾經投放，但效果不明顯</label>
+<label class="opt"><input type="radio" name="ad_status" value="有固定投放 Meta"> 有固定投放 Meta</label>
+<label class="opt"><input type="radio" name="ad_status" value="同時投放 Meta＋Google"> 同時投放 Meta＋Google</label>
+<label class="opt"><input type="radio" name="ad_status" value="其他"> 其他：<input type="text" name="ad_other" placeholder="自行填寫"></label>
+<p class="error-tip">請選擇廣告投放狀況</p>
+</div>
+
+<div class="q-block" data-required="17">
+<div class="q-title">2. 如果有投放廣告，目前最大的困難？（可選2–3個最嚴重問題，沒投廣告可選「無此問題」，至少選1個）</div>
+<label class="opt"><input type="checkbox" name="ad_problem" value="不知道設定目標"> 不知道設定目標</label>
+<label class="opt"><input type="checkbox" name="ad_problem" value="不知道受眾怎麼設定"> 不知道受眾怎麼設定</label>
+<label class="opt"><input type="checkbox" name="ad_problem" value="有曝光但沒有詢問"> 有曝光但沒有詢問</label>
+<label class="opt"><input type="checkbox" name="ad_problem" value="廣告成本太高"> 廣告成本太高</label>
+<label class="opt"><input type="checkbox" name="ad_problem" value="不知道如何看數據"> 不知道如何看數據</label>
+<label class="opt"><input type="checkbox" name="ad_problem" value="無此問題"> 無此問題</label>
+<label class="opt"><input type="checkbox" name="ad_problem" value="其他"> 其他：<input type="text" name="adprob_other" placeholder="自行填寫"></label>
+<p class="error-tip">請選擇廣告投放相關問題</p>
+</div>
+
+<div class="q-block" data-required="18">
+<div class="q-title">3. 目前主要客戶來源？（可選2–3個主要來源，至少選1個）</div>
+<label class="opt"><input type="checkbox" name="customer_source" value="社群自然流量"> 社群自然流量</label>
+<label class="opt"><input type="checkbox" name="customer_source" value="Google 搜尋"> Google 搜尋</label>
+<label class="opt"><input type="checkbox" name="customer_source" value="老客介紹"> 老客介紹</label>
+<label class="opt"><input type="checkbox" name="customer_source" value="廣告"> 廣告</label>
+<label class="opt"><input type="checkbox" name="customer_source" value="實體來客／過路客"> 實體來客／過路客</label>
+<label class="opt"><input type="checkbox" name="customer_source" value="其他"> 其他：<input type="text" name="cust_source_other" placeholder="自行填寫"></label>
+<p class="error-tip">請至少選擇一項客戶來源</p>
+</div>
+
+
+<div class="section-title">成交與客戶經營（找出轉換、信任問題）</div>
+
+<div class="q-block" data-required="19">
+<div class="q-title">1. 客戶通常如何認識你？（可選2–3個最相關，至少選1個）</div>
+<label class="opt"><input type="checkbox" name="know_way" value="社群貼文/短影音自然瀏覽"> 社群貼文/短影音自然瀏覽</label>
+<label class="opt"><input type="checkbox" name="know_way" value="Google搜尋、商家頁找到"> Google搜尋、商家頁找到</label>
+<label class="opt"><input type="checkbox" name="know_way" value="親友、舊客轉介紹"> 親友、舊客轉介紹</label>
+<label class="opt"><input type="checkbox" name="know_way" value="付費廣告曝光看見"> 付費廣告曝光看見</label>
+<label class="opt"><input type="checkbox" name="know_way" value="實體店面、過路客來訪"> 實體店面、過路客來訪</label>
+<label class="opt"><input type="checkbox" name="know_way" value="活動、課程、體驗接觸"> 活動、課程、體驗接觸</label>
+<label class="opt"><input type="checkbox" name="know_way" value="其他"> 其他：<input type="text" name="know_other" placeholder="自行填寫"></label>
+<p class="error-tip">請至少選擇一項客戶認識渠道</p>
+</div>
+
+<div class="q-block" data-required="20">
+<div class="q-title">2. 客戶主要透過什麼方式詢問？（單選）</div>
+<label class="opt"><input type="radio" name="contact_way" value="IG 私訊" required> IG 私訊</label>
+<label class="opt"><input type="radio" name="contact_way" value="LINE"> LINE</label>
+<label class="opt"><input type="radio" name="contact_way" value="官網表單"> 官網表單</label>
+<label class="opt"><input type="radio" name="contact_way" value="電話"> 電話</label>
+<label class="opt"><input type="radio" name="contact_way" value="現場詢問"> 現場詢問</label>
+<label class="opt"><input type="radio" name="contact_way" value="其他"> 其他：<input type="text" name="contact_other" placeholder="自行填寫"></label>
+<p class="error-tip">請選擇客戶主要詢問方式</p>
+</div>
+
+<div class="q-block" data-required="21">
+<div class="q-title">3. 目前最大的成交問題？（可選2–3個最嚴重問題，至少選1個）</div>
+<label class="opt"><input type="checkbox" name="deal_problem" value="沒有人詢問"> 沒有人詢問</label>
+<label class="opt"><input type="checkbox" name="deal_problem" value="有詢問但成交率低"> 有詢問但成交率低</label>
+<label class="opt"><input type="checkbox" name="deal_problem" value="客戶不了解價值"> 客戶不了解價值</label>
+<label class="opt"><input type="checkbox" name="deal_problem" value="缺少信任內容"> 缺少信任內容</label>
+<label class="opt"><input type="checkbox" name="deal_problem" value="舊客沒有再次回購"> 舊客沒有再次回購</label>
+<label class="opt"><input type="checkbox" name="deal_problem" value="其他"> 其他：<input type="text" name="deal_other" placeholder="自行填寫"></label>
+<p class="error-tip">請至少選擇一項成交問題</p>
+</div>
+
+<div class="q-block" data-required="22">
+<div class="q-title">4. 是否有固定經營舊客？（單選）</div>
+<label class="opt"><input type="radio" name="old_customer" value="有會員／LINE 經營" required> 有會員／LINE 經營</label>
+<label class="opt"><input type="radio" name="old_customer" value="偶爾通知活動"> 偶爾通知活動</label>
+<label class="opt"><input type="radio" name="old_customer" value="沒有經營"> 沒有經營</label>
+<label class="opt"><input type="radio" name="old_customer" value="其他"> 其他：<input type="text" name="old_other" placeholder="自行填寫"></label>
+<p class="error-tip">請選擇舊客經營狀況</p>
+</div>
+
+
+<div class="section-title">品牌期待（最能建立信任感、抓核心痛點）</div>
+
+<div class="q-block" data-required="23">
+<div class="q-title">1. 你希望行銷幫助品牌解決什麼？（可選2–3個最相關，至少選1個）</div>
+<label class="opt"><input type="checkbox" name="hope_solve" value="提升品牌曝光、讓更多人看見"> 提升品牌曝光、讓更多人看見</label>
+<label class="opt"><input type="checkbox" name="hope_solve" value="穩定增加私訊詢問、預約數量"> 穩定增加私訊詢問、預約數量</label>
+<label class="opt"><input type="checkbox" name="hope_solve" value="提高整體成交率、增加營收"> 提高整體成交率、增加營收</label>
+<label class="opt"><input type="checkbox" name="hope_solve" value="建立專業品牌形象、拉開同業差異"> 建立專業品牌形象、拉開同業差異</label>
+<label class="opt"><input type="checkbox" name="hope_solve" value="經營舊客、提升回購與轉介紹"> 經營舊客、提升回購與轉介紹</label>
+<label class="opt"><input type="checkbox" name="hope_solve" value="解決內容沒方向、不會做行銷的問題"> 解決內容沒方向、不會做行銷的問題</label>
+<label class="opt"><input type="checkbox" name="hope_solve" value="降低廣告成本、提升廣告效益"> 降低廣告成本、提升廣告效益</label>
+<label class="opt"><input type="checkbox" name="hope_solve" value="不用一直靠人脉、口碑被動接單"> 不用一直靠人脉、口碑被動接單</label>
+<label class="opt"><input type="checkbox" name="hope_solve" value="其他"> 其他：<input type="text" name="hope_other" placeholder="自行填寫"></label>
+<p class="error-tip">請至少選擇一項希望解決的問題</p>
+</div>
+
+<div class="q-block" data-required="24">
+<div class="q-title">2. 目前你覺得品牌最大的問題是？（可選2–3個最相關，至少選1個）</div>
+<label class="opt"><input type="checkbox" name="brand_problem" value="品牌知名度低、曝光不足"> 品牌知名度低、曝光不足</label>
+<label class="opt"><input type="checkbox" name="brand_problem" value="沒有穩定內容、不知道拍什麼發什麼"> 沒有穩定內容、不知道拍什麼發什麼</label>
+<label class="opt"><input type="checkbox" name="brand_problem" value="內容有做但沒流量、沒人看"> 內容有做但沒流量、沒人看</label>
+<label class="opt"><input type="checkbox" name="brand_problem" value="有流量但很難轉換成詢問訂單"> 有流量但很難轉換成詢問訂單</label>
+<label class="opt"><input type="checkbox" name="brand_problem" value="缺少信任內容、客戶不敢下單"> 缺少信任內容、客戶不敢下單</label>
+<label class="opt"><input type="checkbox" name="brand_problem" value="不會操作廣告、怕燒錢沒效果"> 不會操作廣告、怕燒錢沒效果</label>
+<label class="opt"><input type="checkbox" name="brand_problem" value="沒有經營舊客、客源不穩定"> 沒有經營舊客、客源不穩定</label>
+<label class="opt"><input type="checkbox" name="brand_problem" value="品牌定位模糊、跟同業沒差異"> 品牌定位模糊、跟同業沒差異</label>
+<label class="opt"><input type="checkbox" name="brand_problem" value="其他"> 其他：<input type="text" name="brandprob_other" placeholder="自行填寫"></label>
+<p class="error-tip">請至少選擇一項品牌問題</p>
+</div>
+
+<div class="q-block" data-required="25">
+<div class="q-title">3. 有沒有特別想嘗試或改善的方向？（可選2–3個最相關，至少選1個）</div>
+<label class="opt"><input type="checkbox" name="want_try" value="系統化規劃短影音內容、固定產出"> 系統化規劃短影音內容、固定產出</label>
+<label class="opt"><input type="checkbox" name="want_try" value="投放優化廣告、精準獲客"> 投放優化廣告、精準獲客</label>
+<label class="opt"><input type="checkbox" name="want_try" value="重新梳理品牌定位、建立差異形象"> 重新梳理品牌定位、建立差異形象</label>
+<label class="opt"><input type="checkbox" name="want_try" value="優化詢問轉換流程、提高成交"> 優化詢問轉換流程、提高成交</label>
+<label class="opt"><input type="checkbox" name="want_try" value="建立舊客經營、會員體系"> 建立舊客經營、會員體系</label>
+<label class="opt"><input type="checkbox" name="want_try" value="做節慶/新品活動衝業績"> 做節慶/新品活動衝業績</label>
+<label class="opt"><input type="checkbox" name="want_try" value="佈局Google搜尋、被動獲取客戶"> 佈局Google搜尋、被動獲取客戶</label>
+<label class="opt"><input type="checkbox" name="want_try" value="完整外包行銷、節省自己時間"> 完整外包行銷、節省自己時間</label>
+<label class="opt"><input type="checkbox" name="want_try" value="其他"> 其他：<input type="text" name="try_other" placeholder="自行填寫"></label>
+<p class="error-tip">請至少選擇一項想改善的方向</p>
+</div>
+
+
+<p style="text-align:center;margin-top:30px;color:#666">感謝填寫！<br>我會依照你目前的品牌階段、痛點、目標，幫你完整梳理最適合的行銷方式與解決方案，後續會一對一與你討論。</p>
+
+<button type="submit" class="btn">送出表單</button>
+<p class="success-text" id="successMsg">提交成功！我們將盡快為你一對一分析品牌狀況</p>
+
+</form>
+
+</div>
+
+<script>
+const form = document.getElementById('brandForm');
+const requiredBlocks = document.querySelectorAll('.q-block[data-required]');
+
+function resetError() {
+  requiredBlocks.forEach(block => {
+    block.querySelector('.error-tip').style.display = 'none';
+    block.querySelectorAll('input,textarea').forEach(input => {
+      input.classList.remove('error-input');
+    });
+  });
+}
+
+function checkBlock(block) {
+  let isPass = true;
+  const inputs = block.querySelectorAll('input,textarea');
+  const radioInputs = block.querySelectorAll('input[type="radio"]');
+  const checkboxInputs = block.querySelectorAll('input[type="checkbox"]');
+  const textInput = block.querySelector('input[type="text"], textarea');
+
+  if(radioInputs.length > 0) {
+    const hasCheck = Array.from(radioInputs).some(item => item.checked);
+    if(!hasCheck) isPass = false;
+  }
+  if(checkboxInputs.length > 0) {
+    const hasCheck = Array.from(checkboxInputs).some(item => item.checked);
+    if(!hasCheck) isPass = false;
+  }
+  if(textInput && textInput.hasAttribute('required')) {
+    if(!textInput.value.trim()) isPass = false;
+  }
+
+  if(!isPass) {
+    block.querySelector('.error-tip').style.display = 'block';
+    inputs.forEach(input => input.classList.add('error-input'));
+  }
+  return isPass;
+}
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  resetError();
+  let allPass = true;
+  let errorBlock = null;
+
+  requiredBlocks.forEach(block => {
+    if(!checkBlock(block)) {
+      allPass = false;
+      if(!errorBlock) errorBlock = block;
+    }
+  });
+
+  if(!allPass) {
+    errorBlock.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    return;
+  }
+
+  const formData = new FormData(form);
+  let allAnswerText = "";
+  for(let [key,val] of formData.entries()){
+    if(val.trim()!==''){
+      allAnswerText += key + "：" + val + "\n";
+    }
+  }
+
+  const aiPrompt = `
+你是專業品牌整合行銷顧問，請根據以下客戶完整填答問卷，完成專業品牌診斷報告。
+請依照格式輸出：
+1. 品牌現況總整
+2. 目前前3大行銷痛點與問題解析
+3. 品牌當前階段定位（新創/成長/穩定成熟）
+4. 最適合的行銷方案建議（對應6套包月方案）
+5. 短期3個月優先執行策略
+6. 長期成長建議
+
+嚴格禁止空泛口號，所有分析必須依據客戶填寫內容。
+客戶填答內容：
+${allAnswerText}
+  `;
+
+  // 抓取第一題 brand_main_name 做信件標題
+  let brandName = formData.get("brand_main_name") || "未命名品牌";
+  const mailTitle = brandName + "之行銷策略診斷報告";
+  const finalSendText = "【客戶完整填答內容】\n" + allAnswerText + "\n\n【AI專業行銷診斷報告】\n" + aiPrompt;
+
+  await fetch('https://formsubmit.co/8ubble.16@gmail.com', {
+    method:'POST',
+    headers:{'Content-Type':'application/x-www-form-urlencoded'},
+    body:`subject=${mailTitle}&body=${encodeURIComponent(finalSendText)}`
+  });
+
+  document.getElementById('successMsg').style.display = "block";
+  form.reset();
+});
+</script>
+
+</body>
+</html>
